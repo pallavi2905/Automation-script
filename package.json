@@ -1,0 +1,40 @@
+{
+  "name": "qa-automation-assignment",
+  "version": "1.0.0",
+  "description": "QA Automation Test Assignment - Web UI and API Testing with Playwright + TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui --headed",
+    "test:api": "playwright test tests/api",
+    "test:e2e": "playwright test tests/e2e",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:headed": "playwright test --headed",
+    "test:parallel": "playwright test --workers=4",
+    "install:browsers": "playwright install",
+    "install:deps": "playwright install-deps"
+  },
+  "keywords": [
+    "playwright",
+    "typescript", 
+    "automation",
+    "testing",
+    "qa",
+    "e2e",
+    "api"
+  ],
+  "author": "QA Automation Engineer",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.8.0",
+    "typescript": "^5.2.0"
+  },
+  "dependencies": {
+    "faker": "^5.5.3",
+    "@faker-js/faker": "^8.2.0"
+  }
+}
